@@ -112,9 +112,9 @@
 
 	[[PAPER](https://aclanthology.org/2026.acl-long.1509.pdf)]
 
-- **DART: Dynamic Topic Modeling with Decompositional Forecasting and Context-Aware Global Alignment**
+- **GloCTM: Cross-Lingual Topic Modeling via a Global Context Space**
 
-	Minh Xuan Chu, Huy Gia Phung, Tung Nguyen, Linh Van Ngo, Sang Dinh, and Thien Huu Nguyen
+	Nguyen Tien Phat, Ngo Vu Minh, Linh Ngo Van, Nguyen Thi Ngoc Diep, and Thien Huu Nguyen
 
 	Proceedings of AAAI 2026
 
